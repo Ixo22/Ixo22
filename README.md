@@ -1,57 +1,39 @@
-<h1 align="center">👋 Hi there! I'm Alberto ✨</h1>
+# Alberto García Alcolado
 
-<h2 align="left">💻 Computer Science Graduate & Developer</h2>
+**Backend Developer · Java, Spring Boot, PostgreSQL · Angular**
 
-> "_Faber est suae quisque fortunae_" — *Every man is the artisan of his own fortune.*
+Ingeniero informático en Madrid. Lo mío es el backend en Java. En MetLife amplié una aplicación que envía correos a clientes: clases nuevas, SQL, validaciones y datos que llegaban de un AS/400. Por mi cuenta tengo en producción F1nalLap, con backend en Spring Boot y front en Angular.
 
-I'm a passionate **developer** who loves turning ideas into real, functional solutions.  
-I’m constantly exploring new technologies, solving problems, and building things that make a difference.  
+Busco un puesto de desarrollo backend o full stack con Java.
 
-Currently, I’m focused on **web development**, **creative coding**, and **indie projects** that combine design, logic, and innovation.
+[Portfolio](https://www.alberto-garcia.dev) · [LinkedIn](https://www.linkedin.com/in/aalbeerto/) · [CV](https://www.alberto-garcia.dev/cv.pdf) · [aga.alberto.st@gmail.com](mailto:aga.alberto.st@gmail.com)
 
----
+## Proyecto principal: F1nalLap
 
-## 📩 Let's Connect!
+App full stack de Fórmula 1. Empezó como TFG en Angular y hoy tiene backend propio.
 
-Do you have an idea, question, or project to collaborate on?  
-Don't hesitate — coffee’s on me ☕.
+- **API REST** en Java 21 y Spring Boot sobre PostgreSQL, documentada con Swagger.
+- **Ingesta** desde una API externa con paginación, control de ritmo y reintentos.
+- **Simulador de estrategias** determinista, portado de TypeScript a Java.
+- **Tests** contra un PostgreSQL real con Testcontainers, CI en GitHub Actions y despliegue continuo.
 
-<p align="left">
-  <a href="mailto:aga.alberto.st@gmail.com?Subject=Let's%20collaborate!" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/48330849/172060688-5e1bf6ca-7bb9-43a2-b202-001170434946.png" width="45" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aalbeerto/" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/48330849/172059761-c87c0437-c1b5-4e33-8d3e-e00adf4afc57.png" width="45" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/aalbeerto_22/" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/48330849/172059811-e9699771-f560-4217-b698-d64db9b4fe1c.png" width="45" alt="Instagram"/>
-  </a>
-  <a href="https://twitter.com/aalbeerto_22" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/48330849/172059786-980a496d-654e-4d81-add4-b490553bf34d.png" width="45" alt="Twitter"/>
-  </a>
-</p>
+[Código](https://github.com/Ixo22/F1nalLap) · [Demo](https://f1nallap.netlify.app) · [API](https://f1nallap-api.onrender.com/swagger-ui.html) · [Caso de estudio](https://www.alberto-garcia.dev/proyectos/f1nallap)
 
----
+## Otros proyectos
 
-## 🎯 Current Goals
-- [ ] Strengthen my personal brand as a **Web Developer**.  
-- [ ] Build and launch my first **Indie Hacking project**.  
-- [ ] Keep learning, growing, and connecting with awesome people.  
+- **[Plan Tracker](https://github.com/Ixo22/plan-tracker)**: planes en pareja o en grupo. Next.js, Prisma y PostgreSQL.
+- **[Dynamic Language](https://github.com/Ixo22/dynamic-language)**: aprender japonés con frases generadas por IA. Next.js y Supabase.
+
+## Stack
+
+| | |
+| --- | --- |
+| **Backend** | Java (8/11/21), Spring Boot, Spring Data JPA, APIs REST, Maven, Flyway, Python |
+| **Datos** | PostgreSQL, SQL Server, Oracle, MySQL, MongoDB |
+| **Frontend** | Angular, TypeScript, JavaScript, React, Next.js |
+| **Testing** | JUnit, Testcontainers, WireMock, Jasmine/Karma, Playwright, SonarQube |
+| **DevOps** | Git, GitHub Actions, Docker, Linux, Azure DevOps |
 
 ---
 
-## 💼 Technical Skills
-
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
-
-<p align="center">
-  🚀 *“Code. Create. Connect. Repeat.”*  
-</p>
+**In English:** I'm a software engineer based in Madrid, and Java backend is my thing. My main project is F1nalLap, a Formula 1 app in production with a Java 21 and Spring Boot backend on PostgreSQL and an Angular front end. I'm looking for a backend or full stack role with Java.
